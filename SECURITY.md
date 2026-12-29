@@ -121,7 +121,7 @@ Researchers may request earlier disclosure in these cases:
 - **Other vendors affected**: If vulnerability affects multiple platforms
 - **Regulatory requirement**: If disclosure mandated by law
 
-**Request process**: Email `GitHub Security Advisories (private report)` with evidence. Core team votes on amendment.
+**Request process**: Use GitHub Security Advisories (private report) with evidence. Core team votes on amendment.
 
 ---
 
@@ -144,56 +144,16 @@ Researchers MUST:
 - Disclose to exchanges or regulatory bodies without approval
 
 **Violations**: Researchers who violate responsible disclosure may be:
-- Excluded from bug bounty rewards
 - Banned from future security programs
 - Reported to law enforcement (if criminal activity)
 
 ---
 
-## Bug Bounty Program
+## No Bug Bounty
 
-### Scope & Rewards
-
-**In Scope**: Confirmed vulnerabilities in:
-- `crates/qv-*` public APIs (all Rust code)
-- Protocol consensus logic
-- Cryptographic implementations (wrapper layer over liboqs)
-- Network message parsing
-- UTXO state machine
-
-**Out of Scope**:
-- Vulnerabilities in upstream dependencies (liboqs, libp2p, RocksDB, etc.) — report directly to those projects
-- Operational security (key management, infrastructure) — report privately but no bounty
-- Social engineering or phishing
-- Theoretical vulnerabilities without proof-of-concept
-- Vulnerabilities already disclosed publicly
-
-### Bounty Amounts (USD)
-
-| Severity | Base Reward | Bonus (Exploit) | Bonus (Writeup) | Max Total |
-|----------|-------------|-----------------|-----------------|-----------|
-| Critical | $25,000 | +$10,000 | +$5,000 | $40,000 |
-| High | $5,000 | +$2,500 | +$1,000 | $8,500 |
-| Medium | $1,000 | +$500 | +$250 | $1,750 |
-| Low | $100 | — | — | $100 |
-
-**Exploit Bonus**: +50% if you provide working proof-of-concept (not required, but appreciated).
-
-**Writeup Bonus**: +25% if you submit a detailed technical writeup for educational purposes (can be published with attribution).
-
-### Payment Terms
-
-- **Eligibility**: Researcher must comply with responsible disclosure + legal terms
-- **Currency**: USD paid via wire transfer or stablecoin (USDC/USDT)
-- **Timeline**: Payment issued within 30 days of patch release
-- **Tax**: Researcher is responsible for any tax implications
-
-### Leaderboard & Hall of Fame
-
-Top 10 security researchers (by lifetime bounties) are listed on:
-- quantumvault.com/security#hall-of-fame
-- Annual recognition at QuantumVault security summit
-- First priority for future bug bounty program enhancements
+QuantumVault is a personal, pre-alpha hobby project. There is **no bug bounty
+program and no monetary reward** for vulnerability reports. Good-faith reports
+are still welcome and appreciated.
 
 ---
 
@@ -359,7 +319,7 @@ When you report a vulnerability:
 ### Retention
 
 - Reports retained for 5 years (for audit trail)
-- Personal information deleted after bounty payment (unless researcher consents to Hall of Fame)
+- Personal information deleted after the report is closed
 
 ---
 
@@ -386,15 +346,15 @@ A: Critical: 1–7 days. High: 7–30 days. Medium: 30–90 days. This is our ta
 
 **Q: Can I publish my findings before the 90-day deadline?**
 
-A: No, without explicit written permission from the core team. Early disclosure may forfeit bounty eligibility.
+A: No, without explicit written permission from the core team.
 
 **Q: What if I disagree with the severity rating?**
 
 A: Contact the security lead. We'll re-evaluate and explain our assessment. You can appeal to the CEO if unresolved.
 
-**Q: Do you offer a bug bounty for mainnet only, or testnet too?**
+**Q: Do you offer a bug bounty?**
 
-A: Both testnet and mainnet. Testnet vulnerabilities are eligible but may have lower bounty amounts (contact us for specifics).
+A: No. This is a hobby project and no rewards are paid.
 
 ---
 

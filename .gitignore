@@ -43,3 +43,8 @@ Thumbs.db
 /target/doc
 
 /devnet/work
+
+# Local keys and wallets
+genesis-keys.json
+/data-node-*/
+test-wallet.json

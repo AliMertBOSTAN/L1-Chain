@@ -2235,8 +2235,7 @@ Comprehensive security hardening framework: per-crate threat models (STRIDE), 6 
 
 - **Disclosure Policy**: 90-day coordinated timeline, PGP encryption, responsible guidelines
 - **Severity Classification**: CVSS 9–10 (Critical, 24h), 7–9 (High, 7d), 4–7 (Medium, 30d), 0–4 (Low, convenient)
-- **Bug Bounty**: $100–$40k rewards (Low–Critical), with exploits + writeups bonuses
-- **Hall of Fame**: Top 10 researchers credited
+- **Bug Bounty**: none (hobby project, no monetary rewards)
 - **Audit Schedule**: Q3 2026 external audit (tier-1 firm)
 - **Release Signing**: GPG keys for binary verification
 - **Contact**: GitHub Security Advisories (private report) + Twitter/Slack
@@ -2278,7 +2277,7 @@ Comprehensive security hardening framework: per-crate threat models (STRIDE), 6 
 **Completed (No Build Required)**:
 - ✅ Threat model analysis (analysis only, no code required)
 - ✅ Documentation framework (all guides written)
-- ✅ Security policy (disclosure, bug bounty scope defined)
+- ✅ Security policy (disclosure policy; no bug bounty)
 - ✅ Incident runbook (procedures documented)
 - ✅ Key management guidance (operational procedures)
 
