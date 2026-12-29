@@ -15,7 +15,7 @@ QuantumVault follows a **90-day coordinated disclosure** model aligned with indu
 
 **DO NOT** open a public GitHub issue for security vulnerabilities.
 
-**Instead**, email the security team:
+**Instead**, report privately on GitHub (Security tab, "Report a vulnerability"):
 - **Primary**: GitHub Security Advisories (private report)
 - **Subject line**: `[SECURITY] <brief description>`
 - **Include**:
@@ -25,15 +25,6 @@ QuantumVault follows a **90-day coordinated disclosure** model aligned with indu
   - Reproduction steps
   - Suggested fix (if known)
   - Your name + affiliation (for credits)
-
-**PGP Encryption** (optional, highly recommended):
-```
------BEGIN PGP PUBLIC KEY BLOCK-----
-mQINBGQxABMBEADK...  [full key below]
------END PGP PUBLIC KEY BLOCK-----
-```
-
-[Download QuantumVault security PGP key](https://quantumvault.com/security.asc)
 
 ---
 
@@ -109,7 +100,7 @@ Day 61–89         Final preparation
 Day 90            Simultaneous public disclosure + patch release
                   ├─ GitHub release + announcement
                   ├─ Security advisory published
-                  ├─ Twitter / official channels announcement
+                  ├─ GitHub announcement
                   └─ Ecosystem upgrade period begins
 ```
 
@@ -239,15 +230,13 @@ Thanks to Alice Eve for responsible disclosure.
 | Level | Contact | Response Time | Authority |
 |-------|---------|----------------|-----------|
 | **P0 (Critical)** | GitHub Security Advisories (private report) | <1h | CEO + Security Lead |
-| **P1 (High)** | security@quantumvault.com | <4h | Security Lead |
-| **P2 (Medium)** | security@quantumvault.com | <24h | Security Lead |
+| **P1 (High)** | GitHub Security Advisories (private report) | <4h | Security Lead |
+| **P2 (Medium)** | GitHub Security Advisories (private report) | <24h | Security Lead |
 | **P3 (Low)** | GitHub Issues | ≤7 days | Engineering Team |
 
 ### Public Channels
 
-- **Security Home**: quantumvault.com/security
-- **Advisory List**: security-advisories@quantumvault.com (subscribe)
-- **Twitter**: @QuantumVaultL1 (announcements only)
+- **Advisories**: Security tab of this repository
 - **Slack**: #security-advisories (private; invite-only)
 
 ---
@@ -272,7 +261,7 @@ Thanks to Alice Eve for responsible disclosure.
 ```
 -----BEGIN PGP PUBLIC KEY BLOCK-----
 Comment: QuantumVault Release Signing Key
-mQINBGQxABMBEADK... [see quantumvault.com/releases.asc]
+mQINBGQxABMBEADK... [placeholder; no release key published yet]
 -----END PGP PUBLIC KEY BLOCK-----
 ```
 
@@ -285,7 +274,7 @@ curl -O https://github.com/quantumvault/l1/releases/download/v1.2.0/qv-node-v1.2
 # Verify signature
 gpg --verify qv-node-v1.2.0.tar.gz.sig qv-node-v1.2.0.tar.gz
 
-# Expected: "Good signature from "QuantumVault Release <releases@quantumvault.com>""
+# Expected: "Good signature from "QuantumVault Release <releases@quantumvault.example>""
 ```
 
 ---

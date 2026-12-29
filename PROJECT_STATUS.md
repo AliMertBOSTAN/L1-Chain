@@ -2238,7 +2238,7 @@ Comprehensive security hardening framework: per-crate threat models (STRIDE), 6 
 - **Bug Bounty**: none (hobby project, no monetary rewards)
 - **Audit Schedule**: Q3 2026 external audit (tier-1 firm)
 - **Release Signing**: GPG keys for binary verification
-- **Contact**: GitHub Security Advisories (private report) + Twitter/Slack
+- **Contact**: GitHub Security Advisories (private report)
 
 #### 8. GitHub Actions Security Pipeline (`.github/workflows/security.yml`, ~250 lines)
 

@@ -23,15 +23,15 @@
 # Should be distributed geographically for resilience.
 
 [[mainnet]]
-multiaddr = "/dns4/seed1.quantumvault.io/tcp/9944/p2p/12D3KooWCHcr1FTwsf1XL9bnVXYcFcbQE36P5b9wGBxj8sCPq8pU"
+multiaddr = "/dns4/seed1.quantumvault.example/tcp/9944/p2p/12D3KooWCHcr1FTwsf1XL9bnVXYcFcbQE36P5b9wGBxj8sCPq8pU"
 description = "EU-West seed node (Frankfurt)"
 
 [[mainnet]]
-multiaddr = "/dns4/seed2.quantumvault.io/tcp/9944/p2p/12D3KooWDEzCvK8DEeqXvFjbQvEXZBJY8XK8gHpVqTvRXV6zPwMG"
+multiaddr = "/dns4/seed2.quantumvault.example/tcp/9944/p2p/12D3KooWDEzCvK8DEeqXvFjbQvEXZBJY8XK8gHpVqTvRXV6zPwMG"
 description = "US-East seed node (Virginia)"
 
 [[mainnet]]
-multiaddr = "/dns4/seed3.quantumvault.io/tcp/9944/p2p/12D3KooWG7yqK3eZGZpV1fXiJUwBvGzK4eP5xZNmH7D5w4xJzPAF"
+multiaddr = "/dns4/seed3.quantumvault.example/tcp/9944/p2p/12D3KooWG7yqK3eZGZpV1fXiJUwBvGzK4eP5xZNmH7D5w4xJzPAF"
 description = "APAC seed node (Singapore)"
 
 # ============================================================================
@@ -41,11 +41,11 @@ description = "APAC seed node (Singapore)"
 # Lower redundancy than mainnet.
 
 [[testnet]]
-multiaddr = "/dns4/testnet-seed1.quantumvault.io/tcp/9944/p2p/12D3KooWKj7RdxGnE7y7xdvTrFVMQJZLLfCM4N4kP7sVzH5K9qLm"
+multiaddr = "/dns4/testnet-seed1.quantumvault.example/tcp/9944/p2p/12D3KooWKj7RdxGnE7y7xdvTrFVMQJZLLfCM4N4kP7sVzH5K9qLm"
 description = "Testnet seed node (EU)"
 
 [[testnet]]
-multiaddr = "/dns4/testnet-seed2.quantumvault.io/tcp/9944/p2p/12D3KooWR5mP8kF7gH1vZLQnK3xCQYVQwL6P4Knn2mP3rZHLjLmK"
+multiaddr = "/dns4/testnet-seed2.quantumvault.example/tcp/9944/p2p/12D3KooWR5mP8kF7gH1vZLQnK3xCQYVQwL6P4Knn2mP3rZHLjLmK"
 description = "Testnet seed node (US)"
 
 # ============================================================================

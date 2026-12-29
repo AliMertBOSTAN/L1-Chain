@@ -72,7 +72,7 @@ watch -n 1 'curl -s http://localhost:8080/rpc -d "{\"method\":\"qv_chainTip\"}" 
 
 2. **Notify validators** immediately
    - Slack: `@validators Network halt detected. Status: INVESTIGATING`
-   - Email: `validators@quantumvault.com`
+   - Email: `validators@quantumvault.example`
 
 3. **Spin up recovery node**
    - Clone state from known-good backup
@@ -81,7 +81,7 @@ watch -n 1 'curl -s http://localhost:8080/rpc -d "{\"method\":\"qv_chainTip\"}" 
 **If hardware failure**:
 
 1. **Failover to standby node**
-   - Point RPC DNS to backup (`node2.quantumvault.com`)
+   - Point RPC DNS to backup (`node2.quantumvault.example`)
    - Monitor syncing
 
 2. **Investigate failed hardware**
@@ -201,7 +201,7 @@ watch -n 5 'curl -s http://localhost:8080/rpc -d "{\"method\":\"qv_finalityHeigh
 
 ```bash
 # Compare balance across nodes
-for node in node{1,2,3}.quantumvault.com:8080; do
+for node in node{1,2,3}.quantumvault.example:8080; do
   echo "$node:"
   curl http://$node/rpc -d "{\"method\":\"qv_getBalance\",\"params\":[\"<address>\"]}" | jq .result
 done
@@ -309,7 +309,7 @@ watch -n 5 'ps aux | grep qv-node | grep -v grep'
 grep "equivocation" /var/log/qv-node.log
 
 # OR check validator metrics
-curl http://validator-1.quantumvault.com:9090/metrics | grep slashing
+curl http://validator-1.quantumvault.example:9090/metrics | grep slashing
 ```
 
 ### Diagnosis (5–15 minutes)
@@ -509,7 +509,7 @@ Initial Action:
 
 ETA: 30 minutes to resolution
 
-Updates: https://status.quantumvault.com/incidents/2026-04-27-01
+Updates: https://status.quantumvault.example/incidents/2026-04-27-01
 ```
 
 ### Template 2: Resolution Notice
